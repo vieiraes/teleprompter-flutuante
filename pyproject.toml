@@ -1,0 +1,15 @@
+[project]
+name = "teleprompter-flutuante"
+version = "1.0.0"
+description = "Teleprompter numa faixa flutuante abaixo da webcam, escondida do compartilhamento de tela (Linux/X11)"
+readme = "README.md"
+authors = [{ name = "Bruno Vieira" }]
+requires-python = ">=3.10,<3.14"
+dependencies = ["PySide6>=6.7", "python-xlib>=0.33"]
+
+[dependency-groups]
+build = ["pyinstaller>=6.10"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

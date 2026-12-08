@@ -1,0 +1,25 @@
+# Como funciona
+
+Este é um texto de exemplo do Teleprompter Flutuante. Ele fica numa faixa no alto da tela, logo abaixo da webcam, para você ler olhando quase para a câmera.
+
+Aperte Ctrl+Alt+Espaço para o texto começar a rolar. Aperte de novo para pausar.
+
+# Velocidade e posição
+
+Ctrl+Alt+seta para cima deixa mais rápido. Ctrl+Alt+seta para baixo deixa mais devagar.
+
+Ctrl+Alt+seta para a esquerda volta um pouco, e Ctrl+Alt+seta para a direita avança.
+
+# Partes do texto
+
+Linhas que começam com o sinal de cerquilha viram títulos pequenos em amarelo, como o desta parte. Eles não são para ler: servem de marcador.
+
+Ctrl+Alt+Page Up e Ctrl+Alt+Page Down pulam de uma parte para outra.
+
+# Aparência
+
+Clique com o botão direito na faixa e escolha Aparência para mudar a transparência do fundo, a transparência e a cor do texto e o tamanho da letra.
+
+# Pronto
+
+Agora abra o seu próprio texto: botão direito, Abrir texto. Ou arraste um arquivo .txt para cima da faixa.
